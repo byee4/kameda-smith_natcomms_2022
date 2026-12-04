@@ -1,0 +1,18 @@
+#!/usr/bin/env eCLIP_regionnormalize
+
+## Essential Input Files
+clipBamFile:
+  class: File
+  path: inputs/Msi.NSC201cb_Msi1_BIP_rep2.X2A.r1.fqTrTr.sorted.STARUnmapped.out.sorted.STARAligned.outSo.rmDupSo.merged.r2.bam
+inputBamFile:
+  class: File
+  path: inputs/Msi.NSC201cb_Msi1_AI_rep2.NIL.r1.fqTrTr.sorted.STARUnmapped.out.sorted.STARAligned.outSo.rmDupSo.bam
+
+## Default Parameters - shouldn't change except between species
+gencodeGTFFile:
+  class: File
+  path: inputs/gencode.v19.chr_patch_hapl_scaff.annotation.gtf
+gencodeTableBrowserFile:
+  class: File
+  path: inputs/gencode.v19.chr_patch_hapl_scaff.annotation.gtf.parsed_ucsc_tableformat
+

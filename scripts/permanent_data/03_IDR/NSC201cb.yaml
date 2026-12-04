@@ -1,0 +1,31 @@
+#!/usr/bin/env eCLIP_merge_peaks
+
+### eCLIP_merge_peaks ###
+
+rep1_clip_bam_file:
+  class: File
+  path: inputs/Msi.NSC201cb_Msi1_AIP_rep1.X2A.r1.fqTrTr.sorted.STARUnmapped.out.sorted.STARAligned.outSo.rmDupSo.merged.r2.bam
+
+rep1_input_bam_file:
+  class: File
+  path: inputs/Msi.NSC201cb_Msi1_AI_rep1.NIL.r1.fqTrTr.sorted.STARUnmapped.out.sorted.STARAligned.outSo.rmDupSo.r2.bam
+
+rep1_peaks_bed_file:
+  class: File
+  path: inputs/Msi.NSC201cb_Msi1_AIP_rep1.X2A.r1.fqTrTr.sorted.STARUnmapped.out.sorted.STARAligned.outSo.rmDupSo.merged.r2.peakClusters.bed
+  
+  
+rep2_clip_bam_file:
+  class: File
+  path: inputs/Msi.NSC201cb_Msi1_BIP_rep2.X2A.r1.fqTrTr.sorted.STARUnmapped.out.sorted.STARAligned.outSo.rmDupSo.merged.r2.bam
+  
+rep2_input_bam_file:
+  class: File
+  path: inputs/Msi.NSC201cb_Msi1_AI_rep2.NIL.r1.fqTrTr.sorted.STARUnmapped.out.sorted.STARAligned.outSo.rmDupSo.r2.bam
+  
+rep2_peaks_bed_file:
+  class: File
+  path: inputs/Msi.NSC201cb_Msi1_BIP_rep2.X2A.r1.fqTrTr.sorted.STARUnmapped.out.sorted.STARAligned.outSo.rmDupSo.merged.r2.peakClusters.bed
+
+merged_peaks_bed: NSC201cb_Msi1_reproducible_peaks.bed
+merged_peaks_custombed: NSC201cb_Msi1_reproducible_peaks.custombed

@@ -1,0 +1,111 @@
+#!/usr/bin/env eCLIP_pairedend
+
+### eCLIP_pairedend ###
+### wf_get_peaks_scatter.cwl ###
+
+dataset: "Msi"
+
+speciesGenomeDir:
+  class: Directory
+  path: inputs/hg19_star_sjdb
+
+repeatElementGenomeDir:
+  class: Directory
+  path: inputs/hg_repbase_starindex
+
+species: hg19
+
+chrom_sizes:
+  class: File
+  path: inputs/hg19.chrom.sizes
+
+barcodesfasta:
+  class: File
+  path: inputs/yeolabbarcodes_20170101.fasta
+
+randomer_length: "10"
+
+samples:
+  -
+    - ip_read:
+      name: MB002_Msi1_AIP_rep1
+      barcodeids: [A01, B06]
+      read1:
+        class: File
+        path: inputs/merged/MB002-AIP_S2_R1.fastq.gz
+      read2:
+        class: File
+        path: inputs/merged/MB002-AIP_S2_R2.fastq.gz
+
+    - input_read:
+      name: MB002_Msi1_AI_rep1
+      barcodeids: [NIL, NIL]
+      read1:
+        class: File
+        path: inputs/merged/MB002-AI_S1_R1.fastq.gz
+      read2:
+        class: File
+        path: inputs/merged/MB002-AI_S1_R2.fastq.gz
+
+  -
+    - ip_read:
+      name: MB002_Msi1_BIP_rep2
+      barcodeids: [A01, B06]
+      read1:
+        class: File
+        path: inputs/merged/MB002-BIP_S3_R1.fastq.gz
+      read2:
+        class: File
+        path: inputs/merged/MB002-BIP_S3_R2.fastq.gz
+
+    - input_read:
+      name: MB002_Msi1_AI_rep2
+      barcodeids: [NIL, NIL]
+      read1:
+        class: File
+        path: inputs/merged/MB002-AI_S1_R1.fastq.gz
+      read2:
+        class: File
+        path: inputs/merged/MB002-AI_S1_R2.fastq.gz
+
+  -
+    - ip_read:
+      name: NSC201cb_Msi1_AIP_rep1
+      barcodeids: [X2A, X2B]
+      read1:
+        class: File
+        path: inputs/merged/NSC201cb-Msi1-AIP_S14_R1.fastq.gz
+      read2:
+        class: File
+        path: inputs/merged/NSC201cb-Msi1-AIP_S14_R2.fastq.gz
+
+    - input_read: 
+      name: NSC201cb_Msi1_AI_rep1
+      barcodeids: [NIL, NIL]
+      read1:
+        class: File
+        path: inputs/merged/NSC201cb-Msi1-AI_S13_R1.fastq.gz
+      read2:
+        class: File
+        path: inputs/merged/NSC201cb-Msi1-AI_S13_R2.fastq.gz
+
+  -
+    - ip_read:
+      name: NSC201cb_Msi1_BIP_rep2
+      barcodeids: [X2A, X2B]
+      read1:
+        class: File
+        path: inputs/merged/NSC201cb-Msi1-BIP_S15_R1.fastq.gz
+      read2:
+        class: File
+        path: inputs/merged/NSC201cb-Msi1-BIP_S15_R2.fastq.gz
+
+    - input_read:
+      name: NSC201cb_Msi1_AI_rep2
+      barcodeids: [NIL, NIL]
+      read1:
+        class: File
+        path: inputs/merged/NSC201cb-Msi1-AI_S13_R1.fastq.gz
+      read2:
+        class: File
+        path: inputs/merged/NSC201cb-Msi1-AI_S13_R2.fastq.gz
